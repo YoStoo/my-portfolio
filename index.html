@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shervin Wilkinson | Portfolio</title>
-    <meta name="description" content="Portfolio of Shervin Wilkinson, an aspiring AI engineer in Indiana and TripleTen AI/ML bootcamp student. Builder of Bitaxe Radar, a live miner price tracker with a Claude chat, tool calling, and evals.">
+    <meta name="description" content="Portfolio of Shervin Wilkinson: projects in tech, IT, and AI. CompTIA A+. Studying AI/ML at TripleTen. Indiana.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -26,12 +26,11 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-copy">
-                <p class="eyebrow">Aspiring AI Engineer · Indiana</p>
+                <p class="eyebrow">Tech and AI Projects · Indiana</p>
                 <h1>Shervin Wilkinson</h1>
                 <p class="hero-lead">
-                    TripleTen AI/ML bootcamp student. I build Bitaxe Radar, a live
-                    price tracker for home Bitcoin miners with a Claude chat,
-                    tool calling, and evals.
+                    I build projects in tech and AI. CompTIA A+. Studying AI/ML
+                    at TripleTen.
                 </p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="#projects">View projects</a>
@@ -53,19 +52,19 @@
             <div class="section-inner">
                 <h2>About Me</h2>
                 <p class="section-lead">
-                    Building applied AI on a live product, while training in TripleTen's AI/ML bootcamp.
+                    Building projects in tech and AI, while studying in TripleTen's AI/ML bootcamp.
                 </p>
                 <div class="about-grid">
                     <p>
-                        Hi, I'm Shervin Wilkinson — an aspiring AI engineer in Indiana
-                        and a student in TripleTen's AI/ML bootcamp. I build and run
-                        <a href="https://bitaxeradar.com">Bitaxe&nbsp;Radar</a>, a live price
-                        tracker for home Bitcoin miners. The site has an “Ask Bitaxe Radar”
-                        chat, built on the Anthropic Claude API, that looks up today's
-                        prices through tool calling and is checked by a 32-case eval set.
+                        Hi, I'm Shervin Wilkinson, and I build projects in tech and AI
+                        from Indiana. I'm a student in TripleTen's AI/ML bootcamp.
+                        My projects include IT help desk tools, a local AI benchmark
+                        tool, and <a href="https://bitaxeradar.com">Bitaxe&nbsp;Radar</a>,
+                        a live price tracker for home Bitcoin miners with a Claude chat
+                        that looks up today's prices through tool calling.
                     </p>
                     <p>
-                        Before pivoting into AI, I built a technical foundation through
+                        I also built a technical foundation through
                         CompTIA certifications (A+ and ITF+) and Digital Media Technology
                         studies. I currently work under contract at Roche through eTeam,
                         and I bring the same reliability, communication, and problem-solving
@@ -81,7 +80,7 @@
             <div class="section-inner">
                 <h2>Skills</h2>
                 <p class="section-lead">
-                    Tools I use on Bitaxe Radar and in bootcamp, plus what I'm learning next.
+                    Tools I use across my projects and in bootcamp, plus what I'm learning next.
                 </p>
                 <ul class="skills-list">
                     <li>
@@ -166,7 +165,7 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="6.5" r="2.2"/><circle cx="12" cy="17.5" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 11.2 10.2 7.8M8 12.8l2.2 3.4M14 7.8 16 11.2M14 16.2 16 12.8"/></svg>
                         </span>
                         <h3>Currently Learning</h3>
-                        <p>AWS, and RAG — letting a model search written guides, not only structured price data.</p>
+                        <p>AWS, and RAG: letting a model search written guides, not only structured price data.</p>
                     </li>
                 </ul>
             </div>
@@ -176,9 +175,91 @@
             <div class="section-inner">
                 <h2>Projects</h2>
                 <p class="section-lead">
-                    A live product with applied AI, machine learning work from TripleTen, and this portfolio site.
+                    Projects I've built in tech, IT, and AI, including a live product and machine learning work from TripleTen.
                 </p>
                 <div class="project-list">
+                    <article class="project">
+                        <p class="project-label">IT Help Desk Tool · Next.js</p>
+                        <h3>Auto-Sorting IT Ticket Triage Dashboard</h3>
+                        <p class="project-summary">
+                            A help desk dashboard that reads incoming tickets and gives
+                            each one a category, priority, assigned team, and SLA target,
+                            plus a draft first reply. It comes with 24 sample tickets,
+                            supports CSV import and export, and shows charts, search,
+                            and filters for the queue.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Smart Triage sorts tickets with built-in rules, so no API key is needed</li>
+                            <li>Optional Live LLM mode can use Gemini, OpenAI, or a local Ollama server</li>
+                            <li>Ticket details can be reviewed, and category or priority can be changed by hand</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/it-ticket-triage-dashboard" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>React</span>
+                            <span>IT Help Desk</span>
+                            <span>CSV Import</span>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <p class="project-label">IT Help Desk Tool · RAG</p>
+                        <h3>IT Help Desk RAG Bot</h3>
+                        <p class="project-summary">
+                            An IT help desk assistant that answers support questions
+                            using five built-in IT manuals, such as VPN and Wi-Fi,
+                            password and MFA, printer setup, and phishing. It shows
+                            the exact manual passages behind each answer, and you can
+                            upload your own PDF, TXT, or Markdown manuals.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Splits manuals into sections and ranks the best matches with BM25 search</li>
+                            <li>Answers cite their sources, like [1] and [2], which match the Sources panel</li>
+                            <li>Uses Gemini for live answers, with suggested follow-up questions</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/it-helpdesk-rag-bot" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>RAG</span>
+                            <span>BM25</span>
+                            <span>Gemini</span>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <p class="project-label">Local AI · Python CLI</p>
+                        <h3>Local AI Speed &amp; Accuracy Tester</h3>
+                        <p class="project-summary">
+                            A Python command-line tool that tests AI models running
+                            locally in Ollama or LM Studio. It measures how fast each
+                            model is, grades how accurate it is, and builds reports
+                            you can open in a browser. One of its four test categories
+                            is IT troubleshooting.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Runs the same 20-prompt test on every model</li>
+                            <li>Grades answers automatically with keyword, JSON, and code checks</li>
+                            <li>Records hardware details and builds Markdown and interactive HTML reports</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/local-ai-benchmark-tester" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Ollama</span>
+                            <span>LM Studio</span>
+                            <span>Local AI</span>
+                            <span>Benchmarking</span>
+                        </div>
+                    </article>
+
+                    <h3 class="projects-subtitle">Other projects</h3>
                     <article class="project">
                         <p class="project-label">Featured · Live product</p>
                         <h3>Bitaxe Radar</h3>
@@ -204,7 +285,7 @@
                         <ul class="project-highlights">
                             <li>Tool calling: Claude ranks, looks up, or compares miners; code does the math on live data</li>
                             <li>Evals: 32 questions, with an answer key computed from today's prices, graded by code</li>
-                            <li>The eval caught two real bugs — a wrong “from our data” label, and a hijack that made the bot answer like a pirate — and both are fixed live</li>
+                            <li>The eval caught two real bugs: a wrong “from our data” label, and a hijack that made the bot answer like a pirate. Both are fixed live</li>
                             <li>Automated tests and a GitHub Actions collect-and-deploy pipeline</li>
                         </ul>
                         <div class="project-links">
@@ -305,7 +386,7 @@
                             TripleTen project to learn how to work with an AI coding
                             agent. It is a static HTML and CSS site on GitHub Pages.
                             The design is the original one from that first build; the
-                            content now reflects my current work, including Bitaxe Radar.
+                            content now shows my current projects.
                         </p>
                         <ul class="project-highlights">
                             <li>Directed Cursor to design and build a full resume portfolio site</li>
@@ -472,7 +553,7 @@
                     <article class="edu-card">
                         <h3>Robert Morgan Senior High School</h3>
                         <p class="edu-detail">Miami, FL · High School Diploma · June 2023</p>
-                        <p>Magnet Program: Digital Media Technology — studied PC hardware, networking, OS fundamentals, and basic IT concepts. Passed CompTIA ITF+ through the program.</p>
+                        <p>Magnet Program: Digital Media Technology: studied PC hardware, networking, OS fundamentals, and basic IT concepts. Passed CompTIA ITF+ through the program.</p>
                     </article>
                     <article class="edu-card">
                         <h3>CompTIA A+</h3>
@@ -492,7 +573,7 @@
             <div class="section-inner">
                 <h2>Contact</h2>
                 <p class="section-lead">
-                    Based in Indiana — open to connecting about AI engineering opportunities and collaboration.
+                    Based in Indiana. Open to connecting about projects, tech, and AI.
                 </p>
                 <div class="contact-links">
                     <a href="https://github.com/YoStoo" target="_blank" rel="noopener noreferrer">GitHub</a>
