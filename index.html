@@ -10,8 +10,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+    <div class="ambient" aria-hidden="true">
+        <span class="ambient-orb ambient-orb-gold"></span>
+        <span class="ambient-orb ambient-orb-teal"></span>
+        <span class="ambient-orb ambient-orb-soft"></span>
+    </div>
     <header class="site-header">
         <a class="logo" href="#home">Shervin Wilkinson</a>
         <nav class="nav" aria-label="Primary">
@@ -27,19 +33,19 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-copy">
-                <p class="eyebrow">AI &amp; Data · McCordsville, IN</p>
-                <h1>Shervin Wilkinson</h1>
-                <p class="hero-lead">
+                <p class="eyebrow hero-enter">AI &amp; Data · McCordsville, IN</p>
+                <h1 class="hero-enter">Shervin Wilkinson</h1>
+                <p class="hero-lead hero-enter">
                     I build AI agents, evaluation systems, and machine learning
                     tools. Completed TripleTen AI/ML Engineering in December 2026.
                     Open to relocation and remote US roles.
                 </p>
-                <div class="hero-actions">
+                <div class="hero-actions hero-enter">
                     <a class="btn btn-primary" href="#projects">View projects</a>
                     <a class="btn btn-secondary" href="#contact">Get in touch</a>
                 </div>
             </div>
-            <div class="hero-visual" aria-hidden="true">
+            <div class="hero-visual hero-enter" aria-hidden="true">
                 <div class="orbit"></div>
                 <div class="panel">
                     <span>Python</span>
@@ -51,13 +57,13 @@
         </section>
 
         <section id="about" class="section about">
-            <div class="section-inner">
+            <div class="section-inner reveal">
                 <h2>About Me</h2>
                 <p class="section-lead">
                     AI engineer focused on agents, automation, machine learning, and data analytics.
                 </p>
                 <div class="about-grid">
-                    <p>
+                    <p class="reveal">
                         Hi, I'm Shervin Wilkinson. I work in AI and data from
                         McCordsville, Indiana, and I am open to relocation or remote
                         US roles. I completed TripleTen's AI/ML Engineering bootcamp
@@ -65,167 +71,167 @@
                         booking agents, churn prediction copilots, LLM evaluation
                         dashboards, and sales funnel analytics.
                     </p>
-                    <p>
+                    <p class="reveal">
                         I like projects that pair a model or agent with tests,
                         guardrails, and a usable interface. That includes grounded
                         calendar booking, live Claude evals, MLflow-tracked
                         classifiers, and dashboards that show where a funnel leaks.
-                        I first built this portfolio in July 2026 with Cursor, then
-                        kept the original design while updating the content for my
-                        current AI and data work.
+                        I first built this portfolio in July 2026, then kept the
+                        original design while updating the content for my current
+                        AI and data work.
                     </p>
                 </div>
             </div>
         </section>
 
         <section id="skills" class="section skills">
-            <div class="section-inner">
+            <div class="section-inner reveal">
                 <h2>Skills</h2>
                 <p class="section-lead">
                     Tools I use for AI engineering, automation, machine learning, and analytics.
                 </p>
                 <ul class="skills-list">
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8l-1.2 14.5a1 1 0 0 1-1 .9h-3.6a1 1 0 0 1-1-.9L8 4Z"/><path d="M9.5 8h5M9.2 12h5.6"/></svg>
                         </span>
                         <h3>Python</h3>
                         <p>ML pipelines, FastAPI services, eval graders, and data analysis.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8l-1.2 14.5a1 1 0 0 1-1 .9h-3.6a1 1 0 0 1-1-.9L8 4Z"/><path d="M9.5 8h5M9.2 12h5.6"/></svg>
                         </span>
                         <h3>TypeScript</h3>
                         <p>Typed app logic for Next.js agents, webhooks, and dashboards.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 18v2h8v-2M7 9h3M7 12h5"/></svg>
                         </span>
                         <h3>Next.js</h3>
                         <p>Full-stack AI apps with server routes, calendars, and live demos.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>
                         </span>
                         <h3>SQL</h3>
                         <p>Querying, joining, and modeling relational data for analysis and apps.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>
                         </span>
                         <h3>PostgreSQL</h3>
                         <p>Application data for booking agents, calendars, and service backends.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></svg>
                         </span>
                         <h3>REST APIs</h3>
                         <p>JSON endpoints for models, agents, evals, and dashboard data.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="6.5" r="2.2"/><circle cx="12" cy="17.5" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 11.2 10.2 7.8M8 12.8l2.2 3.4M14 7.8 16 11.2M14 16.2 16 12.8"/></svg>
                         </span>
                         <h3>Anthropic Claude API</h3>
                         <p>Tool-using agents, structured outputs, and live evaluation runs.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="6.5" r="2.2"/><circle cx="12" cy="17.5" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 11.2 10.2 7.8M8 12.8l2.2 3.4M14 7.8 16 11.2M14 16.2 16 12.8"/></svg>
                         </span>
                         <h3>OpenAI API</h3>
                         <p>LLM calls for application workflows and evaluation experiments.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10a2 2 0 0 1 2 2v14l-4-2.5L11 20l-4-2.5V6a2 2 0 0 1 2-2Z"/><path d="M9 9h6M9 12h6M9 15h3.5"/></svg>
                         </span>
                         <h3>RAG</h3>
                         <p>Grounding model answers in retrieved source material and policy text.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10a2 2 0 0 1 2 2v14l-4-2.5L11 20l-4-2.5V6a2 2 0 0 1 2-2Z"/><path d="M9 9h6M9 12h6M9 15h3.5"/></svg>
                         </span>
                         <h3>Prompt Engineering</h3>
                         <p>System prompts, policy constraints, and A/B prompt revisions.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9.5L8 14l4-7 4 5.5 4-8.5"/><path d="M4 19h16"/></svg>
                         </span>
                         <h3>Agent Guardrails &amp; Evals</h3>
                         <p>Injection defenses, grounded scheduling, and automated test suites.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="7" r="2.5"/><circle cx="17.5" cy="17" r="2.5"/><path d="M8.8 11.2 15.2 8.2M8.8 12.8l6.4 3"/></svg>
                         </span>
                         <h3>Twilio Webhooks</h3>
                         <p>Voice and SMS event handling for missed-call text-back and booking.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></svg>
                         </span>
                         <h3>FastAPI</h3>
                         <p>Model serving and copilot backends with typed request handling.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9.5L8 14l4-7 4 5.5 4-8.5"/><path d="M4 19h16"/></svg>
                         </span>
                         <h3>XGBoost</h3>
                         <p>Gradient-boosted models for tabular prediction and ranking.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9.5L8 14l4-7 4 5.5 4-8.5"/><path d="M4 19h16"/></svg>
                         </span>
                         <h3>scikit-learn</h3>
                         <p>Feature pipelines, metrics, and classical machine learning models.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9.5L8 14l4-7 4 5.5 4-8.5"/><path d="M4 19h16"/></svg>
                         </span>
                         <h3>MLflow</h3>
                         <p>Experiment tracking, run comparison, and model selection.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 18v2h8v-2M7 9h3M7 12h5"/></svg>
                         </span>
                         <h3>Docker</h3>
                         <p>Containerized model services and reproducible local runs.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10a2 2 0 0 1 2 2v14l-4-2.5L11 20l-4-2.5V6a2 2 0 0 1 2-2Z"/><path d="M9 9h6M9 12h6M9 15h3.5"/></svg>
                         </span>
                         <h3>Git</h3>
                         <p>Version control for project code, notebooks, and this portfolio.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10a2 2 0 0 1 2 2v14l-4-2.5L11 20l-4-2.5V6a2 2 0 0 1 2-2Z"/><path d="M9 9h6M9 12h6M9 15h3.5"/></svg>
                         </span>
                         <h3>GitHub Actions</h3>
                         <p>CI that runs tests on every push and gates training workflows.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="6.5" r="2.2"/><circle cx="12" cy="17.5" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 11.2 10.2 7.8M8 12.8l2.2 3.4M14 7.8 16 11.2M14 16.2 16 12.8"/></svg>
                         </span>
                         <h3>Grok Bot</h3>
                         <p>Building and iterating AI apps with coding agents and live demos.</p>
                     </li>
-                    <li>
+                    <li class="reveal">
                         <span class="skill-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></svg>
                         </span>
@@ -238,27 +244,26 @@
 
         <section id="projects" class="section projects">
             <div class="section-inner">
-                <h2>Projects</h2>
-                <p class="section-lead">
-                    Featured AI agents, machine learning copilots, eval dashboards, and analytics work.
+                <h2 class="reveal">Projects</h2>
+                <p class="section-lead reveal">
+                    Featured work that books appointments, predicts customer risk, checks AI answers, and explains sales drop-offs, plus a live price-comparison site.
                 </p>
                 <div class="project-list">
-                    <article class="project">
+                    <article class="project reveal">
                         <p class="project-label">Featured · AI Agent · Live Demo</p>
                         <h3>AI Missed-Call &amp; SMS Booking Agent</h3>
                         <p class="project-summary">
-                            End-to-end missed-call text-back and two-way SMS appointment
-                            booking agent. It uses grounded 14-day calendar slot
-                            scheduling with zero hallucinated times, book, reschedule,
-                            and cancel action routing, English, Spanish, and Spanglish
-                            support, emergency human-handoff SMS alerts, prompt-injection
-                            and no-fabricated-pricing guardrails, and rate limiting.
+                            When a business misses a phone call, this assistant texts
+                            the customer back and helps them book, change, or cancel
+                            an appointment by message. It only offers real open times
+                            from the next two weeks, so it never invents a slot, and
+                            it can hand urgent cases to a person.
                         </p>
                         <ul class="project-highlights">
-                            <li>Grounded 14-day calendar slots, so the agent never invents appointment times</li>
-                            <li>Two-way SMS booking with book, reschedule, and cancel routing</li>
-                            <li>English, Spanish, and Spanglish support, plus emergency human-handoff SMS alerts</li>
-                            <li>Automated 74-check live Claude evaluation suite plus 10 adversarial chaos tests, iterated from 68/74 + 6/10 to 74/74 + 10/10 passing across 77 live Claude API calls</li>
+                            <li>Texts customers after a missed call and books the visit on a real calendar</li>
+                            <li>Lets people book, reschedule, or cancel by text in English, Spanish, or Spanglish</li>
+                            <li>Alerts a person when a conversation needs human help</li>
+                            <li>Passed a full set of live checks after earlier test runs found mistakes to fix</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://ringbackdemo.apps.grok.bot/demo" target="_blank" rel="noopener noreferrer">Open the live demo</a>
@@ -273,21 +278,19 @@
                         </div>
                     </article>
 
-                    <article class="project">
+                    <article class="project reveal">
                         <p class="project-label">Featured · Machine Learning · LLM Copilot</p>
                         <h3>Customer Churn Copilot</h3>
                         <p class="project-summary">
-                            End-to-end ML and LLM retention copilot trained on the IBM
-                            Telco dataset (7,043 rows). The winning XGBoost model
-                            reaches 0.8477 ROC-AUC and 0.6310 F1, and a live Claude
-                            Haiku 4.5 copilot explains risk, drivers, and retention
-                            takeaways through a FastAPI service.
+                            This tool helps a phone or internet company spot customers
+                            who may cancel. You can describe a customer in plain
+                            English and get a risk score, the main reasons behind it,
+                            and a short suggestion for what to try next.
                         </p>
                         <ul class="project-highlights">
-                            <li>Trained and compared models with MLflow tracking on the IBM Telco churn dataset</li>
-                            <li>Selected XGBoost at 0.8477 ROC-AUC and 0.6310 F1</li>
-                            <li>Paired the model with a live Claude Haiku 4.5 retention copilot</li>
-                            <li>Shipped FastAPI, 14/14 pytest tests, Docker containerization, and GitHub Actions CI</li>
+                            <li>Learned from 7,043 customer records to estimate who is likely to leave</li>
+                            <li>Turns a plain-English question into a clear risk score and explanation</li>
+                            <li>Includes automated tests and a packaged app that can be run the same way each time</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://github.com/YoStoo/customer-churn-copilot" target="_blank" rel="noopener noreferrer">View the code</a>
@@ -304,18 +307,19 @@
                         </div>
                     </article>
 
-                    <article class="project">
+                    <article class="project reveal">
                         <p class="project-label">Featured · LLM Evals · Live Demo</p>
                         <h3>AI Sales Agent QA &amp; A/B Eval Dashboard</h3>
                         <p class="project-summary">
-                            Automated QA and A/B evaluation dashboard measuring AI
-                            sales agent prompt reliability. Prompt B pass rates rose
-                            from 36.7% to 96.7% after a policy-grounded revision.
+                            This dashboard checks whether an AI sales assistant follows
+                            company rules. After the instructions were rewritten, the
+                            assistant went from passing about 37% of test conversations
+                            to about 97%, so a team can see which version is safer to use.
                         </p>
                         <ul class="project-highlights">
-                            <li>Scores prompt reliability across a fixed scenario set</li>
-                            <li>Compares Prompt A and Prompt B with pass rate, policy compliance, and score breakdowns</li>
-                            <li>Raised Prompt B pass rates from 36.7% to 96.7%</li>
+                            <li>Runs the same sales conversations against two versions of the assistant</li>
+                            <li>Shows pass rates, rule-following, and where answers still fail</li>
+                            <li>Raised the improved version from 36.7% to 96.7% passing</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://quote-eval.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
@@ -328,19 +332,19 @@
                         </div>
                     </article>
 
-                    <article class="project">
+                    <article class="project reveal">
                         <p class="project-label">Featured · Data Analytics · Live Demo</p>
                         <h3>Revenue Funnel Drop-off Analyzer</h3>
                         <p class="project-summary">
-                            Interactive sales conversion funnel analyzer covering
-                            1,640 leads and a 13.7% conversion rate. It surfaces
-                            stage-by-stage drop-offs so a team can see where leads
-                            leak before they close.
+                            This dashboard shows where sales leads drop off on the way
+                            to becoming customers. Out of 1,640 leads, 13.7% closed,
+                            and a manager can click each stage to see where the biggest
+                            losses happen.
                         </p>
                         <ul class="project-highlights">
-                            <li>Tracks 1,640 leads through each funnel stage</li>
-                            <li>Reports a 13.7% conversion rate from lead to close</li>
-                            <li>Highlights the largest stage-by-stage drop-offs in an interactive dashboard</li>
+                            <li>Follows 1,640 leads from first contact to a closed sale</li>
+                            <li>Shows a 13.7% close rate and the stages that lose the most people</li>
+                            <li>Helps a team decide where to follow up faster</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://revenue-funnel.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
@@ -352,22 +356,54 @@
                         </div>
                     </article>
 
-                    <h3 class="projects-subtitle">Additional AI &amp; data projects</h3>
+                    <article class="project reveal">
+                        <p class="project-label">Featured · Live product · Claude API</p>
+                        <h3>Bitaxe Radar</h3>
+                        <p class="project-summary">
+                            Bitaxe Radar is a live website that compares prices for
+                            home Bitcoin miners across shops, so a buyer can find the
+                            best current deal. It updates on its own and includes a
+                            chat that answers price questions from today's listings.
+                            Visit it at
+                            <a href="https://bitaxeradar.com" target="_blank" rel="noopener noreferrer">bitaxeradar.com</a>.
+                        </p>
+                        <figure class="project-shot">
+                            <img src="images/bitaxe-radar-home.png" width="1280" height="800" alt="The Bitaxe Radar homepage, with miner categories, today's best prices, and the Ask chat bubble">
+                        </figure>
+                        <ul class="project-highlights">
+                            <li>Checks shop prices and stock on a regular schedule</li>
+                            <li>Lets visitors compare miners and ask a chat about today's prices</li>
+                            <li>Uses automatic checks so the chat stays tied to real listings</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://bitaxeradar.com" target="_blank" rel="noopener noreferrer">Visit the site</a>
+                            <a class="btn btn-secondary" href="https://github.com/YoStoo/bitaxe-radar" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Cloudflare Workers</span>
+                            <span>GitHub Actions</span>
+                            <span>Claude API</span>
+                            <span>Tool Calling</span>
+                            <span>Evals</span>
+                        </div>
+                    </article>
 
-                    <article class="project">
+                    <h3 class="projects-subtitle">Additional projects</h3>
+
+                    <article class="project reveal">
                         <p class="project-label">MLOps · DVC, MLflow, Evidently</p>
                         <h3>Student Dropout MLOps Pipeline</h3>
                         <p class="project-summary">
-                            End-to-end MLOps pipeline for student dropout prediction.
-                            Data is versioned with DVC, experiments are tracked in
-                            MLflow, tests run in pytest, GitHub Actions gates training
-                            on a quality threshold, and Evidently checks for data drift.
+                            This project predicts which students may drop out, then
+                            keeps that prediction system organized, tested, and
+                            watched over time. That makes it safer to retrain the
+                            model when new student data arrives.
                         </p>
                         <ul class="project-highlights">
-                            <li>Versioned dataset and training configs with Git and DVC</li>
-                            <li>Compared five experiments in MLflow and selected a balanced logistic regression model</li>
-                            <li>CI runs tests, then trains only if ROC-AUC meets the quality gate</li>
-                            <li>Evidently drift monitoring with a configured 0.25 threshold</li>
+                            <li>Compares several prediction models and keeps the strongest one</li>
+                            <li>Runs automatic tests before a new model is saved</li>
+                            <li>Watches for changes in the incoming data that could make predictions worse</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://github.com/YoStoo/student-dropout-mlops" target="_blank" rel="noopener noreferrer">View the code</a>
@@ -382,19 +418,46 @@
                         </div>
                     </article>
 
-                    <article class="project">
+                    <article class="project reveal">
+                        <p class="project-label">RAG · LLM Q&amp;A</p>
+                        <h3>IT Help Desk RAG Bot</h3>
+                        <p class="project-summary">
+                            This assistant answers support questions by looking up the
+                            right pages in company manuals, then showing the exact
+                            passages it used. That helps a person check the answer
+                            before sharing the steps with someone else.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Finds the most relevant manual pages for each question</li>
+                            <li>Shows the source text behind every answer</li>
+                            <li>Lets you upload your own manuals and ask follow-up questions</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://it-helpdesk.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
+                            <a class="btn btn-secondary" href="https://github.com/YoStoo/it-helpdesk-rag-bot" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>RAG</span>
+                            <span>BM25</span>
+                            <span>LLM Q&amp;A</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
                         <p class="project-label">Local AI · Python CLI</p>
                         <h3>Local AI Speed &amp; Accuracy Tester</h3>
                         <p class="project-summary">
-                            A Python command-line tool that tests AI models running
-                            locally in Ollama or LM Studio. It measures how fast each
-                            model is, grades how accurate it is, and builds reports
-                            you can open in a browser.
+                            This tool tests AI models that run on your own computer.
+                            It checks how fast each model answers and how often those
+                            answers are right, then builds a report you can open in
+                            a browser and compare.
                         </p>
                         <ul class="project-highlights">
-                            <li>Runs the same 20-prompt test on every model</li>
-                            <li>Grades answers automatically with keyword, JSON, and code checks</li>
-                            <li>Records hardware details and builds Markdown and interactive HTML reports</li>
+                            <li>Gives every model the same 20 test questions</li>
+                            <li>Scores speed and accuracy without needing a person to grade each reply</li>
+                            <li>Saves a readable report of the results</li>
                         </ul>
                         <div class="project-links">
                             <a class="btn btn-primary" href="https://github.com/YoStoo/local-ai-benchmark-tester" target="_blank" rel="noopener noreferrer">View the code</a>
@@ -407,18 +470,110 @@
                             <span>Benchmarking</span>
                         </div>
                     </article>
+
+                    <article class="project reveal">
+                        <p class="project-label">AI triage · Automated classification</p>
+                        <h3>Auto-Sorting Ticket Triage Dashboard</h3>
+                        <p class="project-summary">
+                            This dashboard reads incoming support tickets and sorts
+                            them by topic, urgency, and team, then drafts a first
+                            reply. A technician can start from a sorted queue instead
+                            of a messy inbox.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Automatically labels each ticket and suggests who should handle it</li>
+                            <li>Lets a team import a spreadsheet of tickets and filter the queue</li>
+                            <li>Can optionally ask an AI model to help with the first pass</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://ticket-triage.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
+                            <a class="btn btn-secondary" href="https://github.com/YoStoo/it-ticket-triage-dashboard" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>Classification</span>
+                            <span>AI Triage</span>
+                            <span>CSV Import</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
+                        <p class="project-label">APIs and Web Services · TripleTen</p>
+                        <h3>House Price Prediction API</h3>
+                        <p class="project-summary">
+                            This web service estimates a home price from details like
+                            bedrooms, bathrooms, and square footage. You send the
+                            details, it checks that they make sense, and it returns
+                            a price in dollars.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/house-price-api" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Pydantic</span>
+                            <span>scikit-learn</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
+                        <p class="project-label">Neural Networks · TripleTen</p>
+                        <h3>Insurance Cost Neural Network</h3>
+                        <p class="project-summary">
+                            This model estimates a person's yearly medical insurance
+                            bill from details like age, BMI, and whether they smoke.
+                            On people it had not seen before, it was much closer than
+                            simply guessing the typical bill for everyone.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/insurance-cost-neural-net" target="_blank" rel="noopener noreferrer">View the code</a>
+                            <a class="btn btn-secondary" href="https://github.com/YoStoo/insurance-cost-neural-net/blob/main/insurance_nn.ipynb" target="_blank" rel="noopener noreferrer">Open the notebook</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Keras</span>
+                            <span>TensorFlow</span>
+                            <span>scikit-learn</span>
+                            <span>Jupyter Notebook</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
+                        <p class="project-label">Docker &amp; Kubernetes · TripleTen</p>
+                        <h3>Titanic Survival Prediction API</h3>
+                        <p class="project-summary">
+                            This web service predicts whether a Titanic passenger
+                            would have survived, based on details like ticket class,
+                            age, and fare. Anyone can run the packaged app with one
+                            command and try a prediction in the browser.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/titanic-survival-api" target="_blank" rel="noopener noreferrer">View the code</a>
+                            <a class="btn btn-secondary" href="https://hub.docker.com/r/stoo14/titanic-survival-api" target="_blank" rel="noopener noreferrer">Docker Hub</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>scikit-learn</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>GitHub Actions</span>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section id="experience" class="section experience">
-            <div class="section-inner">
+            <div class="section-inner reveal">
                 <h2>Experience</h2>
                 <p class="section-lead">
                     Recent roles that built reliability, accuracy, and calm work under pressure.
                 </p>
                 <div class="timeline">
-                    <article class="job">
+                    <article class="job reveal">
                         <div class="job-meta">
                             <h3>Forklift Operator (Replenishment)</h3>
                             <p class="job-org">Roche Diagnostics (via eTeam)</p>
@@ -431,7 +586,7 @@
                         </ul>
                     </article>
 
-                    <article class="job">
+                    <article class="job reveal">
                         <div class="job-meta">
                             <h3>Lube Technician</h3>
                             <p class="job-org">Valvoline Instant Oil Change</p>
@@ -448,28 +603,28 @@
         </section>
 
         <section id="education" class="section education">
-            <div class="section-inner">
+            <div class="section-inner reveal">
                 <h2>Education &amp; Certifications</h2>
                 <p class="section-lead">
                     AI/ML training, high school diploma, and certifications.
                 </p>
                 <div class="edu-grid">
-                    <article class="edu-card">
+                    <article class="edu-card reveal">
                         <h3>TripleTen</h3>
                         <p class="edu-detail">AI/ML Engineering Bootcamp · Completed, December 2026</p>
                         <p>Completed training in Python, SQL, machine learning, model serving, Docker, and applied AI projects.</p>
                     </article>
-                    <article class="edu-card">
+                    <article class="edu-card reveal">
                         <h3>Robert Morgan Educational Center</h3>
                         <p class="edu-detail">High School Diploma · June 2023</p>
                         <p>High school diploma completed in June 2023.</p>
                     </article>
-                    <article class="edu-card">
+                    <article class="edu-card reveal">
                         <h3>CompTIA A+</h3>
                         <p class="edu-detail">Certification</p>
                         <p>CompTIA A+ certification.</p>
                     </article>
-                    <article class="edu-card">
+                    <article class="edu-card reveal">
                         <h3>CompTIA ITF+</h3>
                         <p class="edu-detail">Certification</p>
                         <p>CompTIA ITF+ certification.</p>
@@ -479,12 +634,12 @@
         </section>
 
         <section id="contact" class="section contact">
-            <div class="section-inner">
+            <div class="section-inner reveal">
                 <h2>Contact</h2>
                 <p class="section-lead">
                     Based in McCordsville, IN. Open to relocation and remote US roles in AI and data.
                 </p>
-                <div class="contact-links">
+                <div class="contact-links reveal">
                     <a href="mailto:shervinw14@gmail.com">shervinw14@gmail.com</a>
                     <a href="https://www.linkedin.com/in/shervinwilkinson" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <a href="https://github.com/YoStoo" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -494,7 +649,8 @@
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Shervin Wilkinson. Built with Cursor.</p>
+        <p>Made by Shervin Wilkinson</p>
     </footer>
+    <script src="script.js" defer></script>
 </body>
 </html>
