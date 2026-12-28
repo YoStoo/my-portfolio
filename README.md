@@ -26,7 +26,7 @@ Personal portfolio site of Shervin Wilkinson, an AI and data engineer in McCords
 
 ## Tech stack
 
-- HTML and CSS (no framework)
+- HTML, CSS, and a small amount of JavaScript for motion and navigation
 - [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) and [Manrope](https://fonts.google.com/specimen/Manrope) from Google Fonts
 - Hosted on [GitHub Pages](https://yostoo.github.io/my-portfolio/)
 
