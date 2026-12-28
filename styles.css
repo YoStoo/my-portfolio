@@ -22,6 +22,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -465,6 +466,7 @@ img {
     font-weight: 600;
     border-bottom: 1px solid transparent;
     transition: border-color 0.2s ease;
+    overflow-wrap: anywhere;
 }
 
 .contact-links a:hover,
@@ -563,9 +565,12 @@ img {
     }
 
     .about-grid,
-    .skills-list,
     .edu-grid {
         grid-template-columns: 1fr;
+    }
+
+    .skills-list {
+        grid-template-columns: 1fr 1fr;
     }
 
     .job {
@@ -592,6 +597,10 @@ img {
 
     .skills-list {
         grid-template-columns: 1fr;
+    }
+
+    html {
+        scroll-padding-top: 10.5rem;
     }
 }
 
