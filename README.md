@@ -1,25 +1,22 @@
 # Shervin Wilkinson: Portfolio
 
-Personal portfolio site of Shervin Wilkinson, who builds projects in tech and AI in Indiana. He has CompTIA A+ and is a student in TripleTen's AI/ML bootcamp.
+Personal portfolio site of Shervin Wilkinson, an AI and data engineer in McCordsville, IN. He completed TripleTen AI/ML Engineering in December 2026 and is open to relocation or remote US roles.
 
 **Live site:** [yostoo.github.io/my-portfolio](https://yostoo.github.io/my-portfolio/)
 
-![The portfolio homepage, with the name, a short intro, and skill tiles for Python, the Claude API, evals, and JavaScript](images/portfolio-desktop.png)
+![The portfolio homepage, with the name, an AI and data intro, and skill tiles for Python, the Claude API, evals, and XGBoost](images/portfolio-desktop.png)
 
 ## What's on the site
 
-- **About, skills, experience, and education.** Skills across IT, hardware, and AI, plus work history, CompTIA certifications, and TripleTen training.
-- **Projects.** The projects are listed in this order:
-  - **[Auto-Sorting IT Ticket Triage Dashboard](https://github.com/YoStoo/it-ticket-triage-dashboard).** A help desk dashboard that sorts incoming tickets by category, priority, and team, and drafts a first reply.
-  - **[IT Help Desk RAG Bot](https://github.com/YoStoo/it-helpdesk-rag-bot).** An IT help desk assistant that answers support questions from IT manuals and shows the exact passages behind each answer.
-  - **[Local AI Speed & Accuracy Tester](https://github.com/YoStoo/local-ai-benchmark-tester).** A Python command-line tool that tests the speed and accuracy of AI models running locally in Ollama or LM Studio.
-- **Other projects.**
-  - **[Bitaxe Radar](https://bitaxeradar.com).** A live price tracker for home Bitcoin miners, with a Claude chat that uses tool calling and an automatic eval set. Code: [YoStoo/bitaxe-radar](https://github.com/YoStoo/bitaxe-radar).
-  - **[Insurance Cost Neural Net](https://github.com/YoStoo/insurance-cost-neural-net).** A Keras neural network that estimates medical insurance bills (test MAE `$2,359`, R² 0.863), about 71% lower error than guessing the median bill.
-  - **[Titanic Survival API](https://github.com/YoStoo/titanic-survival-api).** A Random Forest model (81.6% accuracy) served with FastAPI, shipped as a Docker image on [Docker Hub](https://hub.docker.com/r/stoo14/titanic-survival-api), with Kubernetes manifests, automated tests, and CI.
-  - **[House Price Prediction API](https://github.com/YoStoo/house-price-api).** A FastAPI service that serves a pre-trained Random Forest house-price model.
-  - **This portfolio site.** Built in July 2026 with Cursor, as a TripleTen project to learn AI coding agents.
-  - **Earlier TripleTen data projects.** A prepaid-plan revenue analysis (Megaline) and an Instacart shopping-habits EDA.
+- **About, skills, experience, and education.** AI and data focus, current skills, recent work history, TripleTen completion, and certifications.
+- **Featured projects.**
+  - **[AI Missed-Call & SMS Booking Agent](https://ringbackdemo.apps.grok.bot/demo).** Missed-call text-back and two-way SMS appointment booking, with grounded calendar slots, guardrails, and a live Claude eval suite.
+  - **[Customer Churn Copilot](https://github.com/YoStoo/customer-churn-copilot).** XGBoost churn model on the IBM Telco dataset (0.8477 ROC-AUC, 0.6310 F1) with a Claude Haiku 4.5 retention copilot, FastAPI, MLflow, tests, Docker, and CI.
+  - **[AI Sales Agent QA & A/B Eval Dashboard](https://quote-eval.apps.grok.bot).** Automated QA and A/B evaluation that raised Prompt B pass rates from 36.7% to 96.7%.
+  - **[Revenue Funnel Drop-off Analyzer](https://revenue-funnel.apps.grok.bot).** Interactive funnel analyzer covering 1,640 leads and a 13.7% conversion rate.
+- **Additional AI & data projects.**
+  - **[Student Dropout MLOps Pipeline](https://github.com/YoStoo/student-dropout-mlops).** Dropout prediction pipeline with DVC, MLflow, pytest, GitHub Actions, and Evidently.
+  - **[Local AI Speed & Accuracy Tester](https://github.com/YoStoo/local-ai-benchmark-tester).** Python CLI that benchmarks local Ollama and LM Studio models and builds HTML reports.
 
 ## Tech stack
 
@@ -29,7 +26,7 @@ Personal portfolio site of Shervin Wilkinson, who builds projects in tech and AI
 
 ## How it was built
 
-I built this site in July 2026 with [Cursor](https://cursor.com), as a TripleTen project to practice directing an AI coding agent. The design (layout, colors, type, and motion) is from that first build. Later updates keep that design and refresh the content so it matches my current projects.
+I built this site in July 2026 with [Cursor](https://cursor.com), as a TripleTen project to practice directing an AI coding agent. The design (layout, colors, type, and motion) is from that first build. Later updates keep that design and refresh the content so it matches my current AI and data projects.
 
 ## Run locally
 
