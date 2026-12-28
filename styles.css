@@ -1035,20 +1035,6 @@ h2.reveal.is-visible::after,
     border-bottom-color: var(--accent);
 }
 
-.project-shot {
-    margin: 1.25rem 0 0;
-    border-radius: 14px;
-    border: 1px solid var(--line);
-    overflow: hidden;
-    background: var(--surface);
-    box-shadow: var(--shadow);
-}
-
-.project-shot img {
-    width: 100%;
-    height: auto;
-}
-
 .project-links {
     display: flex;
     flex-wrap: wrap;
