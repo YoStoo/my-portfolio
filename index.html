@@ -62,11 +62,11 @@
                 </div>
                 <ul class="hero-stats hero-enter">
                     <li>
-                        <strong data-count="12">12</strong>
+                        <strong data-count="13">13</strong>
                         <span>Projects</span>
                     </li>
                     <li>
-                        <strong data-count="6">6</strong>
+                        <strong data-count="5">5</strong>
                         <span>Live demos</span>
                     </li>
                     <li>
@@ -101,15 +101,15 @@
                         Hi, I'm Shervin Wilkinson. I work in AI and data from
                         McCordsville, Indiana, and I am open to relocation or remote
                         US roles. I completed TripleTen's AI/ML Engineering bootcamp
-                        in December 2026. My recent work covers missed-call SMS
-                        booking agents, churn prediction copilots, LLM evaluation
-                        dashboards, and sales funnel analytics.
+                        in December 2026. My recent work covers appointment
+                        booking agents, sales prompt evals, churn prediction
+                        copilots, and plain-English data questions.
                     </p>
                     <p class="reveal">
                         I like projects that pair a model or agent with tests,
                         guardrails, and a usable interface. That includes grounded
                         calendar booking, live Claude evals, MLflow-tracked
-                        classifiers, and dashboards that show where a funnel leaks.
+                        classifiers, and read-only SQL from plain English.
                         I first built this portfolio in July 2026, then kept the
                         original design while updating the content for my current
                         AI and data work.
@@ -290,35 +290,34 @@
             <div class="section-inner">
                 <h2 class="reveal">Projects</h2>
                 <p class="section-lead reveal">
-                    Featured work that books appointments, predicts customer risk, checks AI answers, and explains sales drop-offs, plus a live price-comparison site.
+                    Featured AI work that books appointments, scores sales prompts, predicts customer risk, and answers business questions in plain English.
                 </p>
                 <div class="project-list">
                     <article class="project reveal tilt-card">
-                        <p class="project-label">Featured · AI Agent · Live Demo</p>
-                        <h3>AI Missed-Call &amp; SMS Booking Agent</h3>
+                        <p class="project-label">Featured · AI Agent</p>
+                        <h3>AI Appointment Booking Agent</h3>
                         <p class="project-summary">
-                            When a business misses a phone call, this assistant texts
-                            the customer back and helps them book, change, or cancel
-                            an appointment by message. It only offers real open times
-                            from the next two weeks, so it never invents a slot, and
-                            it can hand urgent cases to a person.
+                            AI texting and voice agent that books roofing appointments.
                         </p>
-                        <ul class="project-highlights">
-                            <li>Texts customers after a missed call and books the visit on a real calendar</li>
-                            <li>Lets people book, reschedule, or cancel by text in English, Spanish, or Spanglish</li>
-                            <li>Alerts a person when a conversation needs human help</li>
-                            <li>Passed a full set of live checks after earlier test runs found mistakes to fix</li>
-                        </ul>
+                        <p class="project-score">
+                            Real-model test: 35/36 text conversations and 9/10 voice calls passed, zero fallback replies. Replies in English and Spanish, books only after the customer says yes.
+                        </p>
                         <div class="project-links">
-                            <a class="btn btn-primary" href="https://ringbackdemo.apps.grok.bot/demo" target="_blank" rel="noopener noreferrer">Open the live demo</a>
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/ai-appointment-booking-agent" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                         </div>
-                        <div class="project-tags">
-                            <span>TypeScript</span>
-                            <span>Next.js</span>
-                            <span>PostgreSQL</span>
-                            <span>Anthropic Claude API</span>
-                            <span>Twilio Voice &amp; SMS</span>
-                            <span>A2P 10DLC</span>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">Featured · LLM Evals</p>
+                        <h3>AI Sales Agent A/B Eval Dashboard</h3>
+                        <p class="project-summary">
+                            Tests two versions of an AI sales agent's prompt on 30 scenarios and scores them.
+                        </p>
+                        <p class="project-score">
+                            Live run: Prompt A 25/30, Prompt B 28/30. The difference was not statistically significant yet.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/ai-sales-agent-eval-dashboard" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                         </div>
                     </article>
 
@@ -326,107 +325,28 @@
                         <p class="project-label">Featured · Machine Learning · LLM Copilot</p>
                         <h3>Customer Churn Copilot</h3>
                         <p class="project-summary">
-                            This tool helps a phone or internet company spot customers
-                            who may cancel. You can describe a customer in plain
-                            English and get a risk score, the main reasons behind it,
-                            and a short suggestion for what to try next.
+                            Describe a customer in plain English, get a churn risk score from a trained XGBoost model (ROC-AUC 0.8477) and a next step.
                         </p>
-                        <ul class="project-highlights">
-                            <li>Learned from 7,043 customer records to estimate who is likely to leave</li>
-                            <li>Turns a plain-English question into a clear risk score and explanation</li>
-                            <li>Includes automated tests and a packaged app that can be run the same way each time</li>
-                        </ul>
+                        <p class="project-score">
+                            Copilot test: 30/30.
+                        </p>
                         <div class="project-links">
-                            <a class="btn btn-primary" href="https://github.com/YoStoo/customer-churn-copilot" target="_blank" rel="noopener noreferrer">View the code</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>XGBoost</span>
-                            <span>Claude Haiku 4.5</span>
-                            <span>FastAPI</span>
-                            <span>MLflow</span>
-                            <span>pytest</span>
-                            <span>Docker</span>
-                            <span>GitHub Actions</span>
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/customer-churn-copilot" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                         </div>
                     </article>
 
                     <article class="project reveal tilt-card">
-                        <p class="project-label">Featured · LLM Evals · Live Demo</p>
-                        <h3>AI Sales Agent QA &amp; A/B Eval Dashboard</h3>
+                        <p class="project-label">Featured · Data · Live Demo</p>
+                        <h3>Ask Your Data</h3>
                         <p class="project-summary">
-                            This dashboard checks whether an AI sales assistant follows
-                            company rules. After the instructions were rewritten, the
-                            assistant went from passing about 37% of test conversations
-                            to about 97%, so a team can see which version is safer to use.
+                            Ask business questions in plain English; it writes safe read-only SQL, shows a chart and explains.
                         </p>
-                        <ul class="project-highlights">
-                            <li>Runs the same sales conversations against two versions of the assistant</li>
-                            <li>Shows pass rates, rule-following, and where answers still fail</li>
-                            <li>Raised the improved version from 36.7% to 96.7% passing</li>
-                        </ul>
-                        <div class="project-links">
-                            <a class="btn btn-primary" href="https://quote-eval.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>LLM Evals</span>
-                            <span>Prompt Engineering</span>
-                            <span>A/B Testing</span>
-                            <span>Web Dashboard</span>
-                        </div>
-                    </article>
-
-                    <article class="project reveal tilt-card">
-                        <p class="project-label">Featured · Data Analytics · Live Demo</p>
-                        <h3>Revenue Funnel Drop-off Analyzer</h3>
-                        <p class="project-summary">
-                            This dashboard shows where sales leads drop off on the way
-                            to becoming customers. Out of 1,640 leads, 13.7% closed,
-                            and a manager can click each stage to see where the biggest
-                            losses happen.
+                        <p class="project-score">
+                            Test: 30/30 correct answers, 6/6 unsafe requests refused.
                         </p>
-                        <ul class="project-highlights">
-                            <li>Follows 1,640 leads from first contact to a closed sale</li>
-                            <li>Shows a 13.7% close rate and the stages that lose the most people</li>
-                            <li>Helps a team decide where to follow up faster</li>
-                        </ul>
                         <div class="project-links">
-                            <a class="btn btn-primary" href="https://revenue-funnel.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Data Analytics</span>
-                            <span>Funnel Modeling</span>
-                            <span>Interactive Web Dashboard</span>
-                        </div>
-                    </article>
-
-                    <article class="project reveal tilt-card">
-                        <p class="project-label">Featured · Live product · Claude API</p>
-                        <h3>Bitaxe Radar</h3>
-                        <p class="project-summary">
-                            Bitaxe Radar is a live website that compares prices for
-                            home Bitcoin miners across shops, so a buyer can find the
-                            best current deal. It updates on its own and includes a
-                            chat that answers price questions from today's listings.
-                            Visit it at
-                            <a href="https://bitaxeradar.com" target="_blank" rel="noopener noreferrer">bitaxeradar.com</a>.
-                        </p>
-                        <ul class="project-highlights">
-                            <li>Checks shop prices and stock on a regular schedule</li>
-                            <li>Lets visitors compare miners and ask a chat about today's prices</li>
-                            <li>Uses automatic checks so the chat stays tied to real listings</li>
-                        </ul>
-                        <div class="project-links">
-                            <a class="btn btn-primary" href="https://bitaxeradar.com" target="_blank" rel="noopener noreferrer">Visit the site</a>
-                            <a class="btn btn-secondary" href="https://github.com/YoStoo/bitaxe-radar" target="_blank" rel="noopener noreferrer">View the code</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Cloudflare Workers</span>
-                            <span>GitHub Actions</span>
-                            <span>Claude API</span>
-                            <span>Tool Calling</span>
-                            <span>Evals</span>
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/ask-your-data" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                            <a class="btn btn-secondary" href="https://ask-your-data.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
                         </div>
                     </article>
 
@@ -456,6 +376,123 @@
                             <span>Evidently</span>
                             <span>pytest</span>
                             <span>GitHub Actions</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">APIs and Web Services · TripleTen</p>
+                        <h3>House Price Prediction API</h3>
+                        <p class="project-summary">
+                            This web service estimates a home price from details like
+                            bedrooms, bathrooms, and square footage. You send the
+                            details, it checks that they make sense, and it returns
+                            a price in dollars.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/house-price-api" target="_blank" rel="noopener noreferrer">View the code</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Pydantic</span>
+                            <span>scikit-learn</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">Neural Networks · TripleTen</p>
+                        <h3>Insurance Cost Neural Network</h3>
+                        <p class="project-summary">
+                            This model estimates a person's yearly medical insurance
+                            bill from details like age, BMI, and whether they smoke.
+                            On people it had not seen before, it was much closer than
+                            simply guessing the typical bill for everyone.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/insurance-cost-neural-net" target="_blank" rel="noopener noreferrer">View the code</a>
+                            <a class="btn btn-secondary" href="https://github.com/YoStoo/insurance-cost-neural-net/blob/main/insurance_nn.ipynb" target="_blank" rel="noopener noreferrer">Open the notebook</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Keras</span>
+                            <span>TensorFlow</span>
+                            <span>scikit-learn</span>
+                            <span>Jupyter Notebook</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">Docker &amp; Kubernetes · TripleTen</p>
+                        <h3>Titanic Survival Prediction API</h3>
+                        <p class="project-summary">
+                            This web service predicts whether a Titanic passenger
+                            would have survived, based on details like ticket class,
+                            age, and fare. Anyone can run the packaged app with one
+                            command and try a prediction in the browser.
+                        </p>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://github.com/YoStoo/titanic-survival-api" target="_blank" rel="noopener noreferrer">View the code</a>
+                            <a class="btn btn-secondary" href="https://hub.docker.com/r/stoo14/titanic-survival-api" target="_blank" rel="noopener noreferrer">Docker Hub</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>scikit-learn</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>GitHub Actions</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">AI Agent · Live Demo</p>
+                        <h3>AI Missed-Call &amp; SMS Booking Agent</h3>
+                        <p class="project-summary">
+                            When a business misses a phone call, this assistant texts
+                            the customer back and helps them book, change, or cancel
+                            an appointment by message. It only offers real open times
+                            from the next two weeks, so it never invents a slot, and
+                            it can hand urgent cases to a person.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Texts customers after a missed call and books the visit on a real calendar</li>
+                            <li>Lets people book, reschedule, or cancel by text in English, Spanish, or Spanglish</li>
+                            <li>Alerts a person when a conversation needs human help</li>
+                            <li>Passed a full set of live checks after earlier test runs found mistakes to fix</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://ringbackdemo.apps.grok.bot/demo" target="_blank" rel="noopener noreferrer">Open the live demo</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Anthropic Claude API</span>
+                            <span>Twilio Voice &amp; SMS</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal tilt-card">
+                        <p class="project-label">Data Analytics · Live Demo</p>
+                        <h3>Revenue Funnel Drop-off Analyzer</h3>
+                        <p class="project-summary">
+                            This dashboard shows where sales leads drop off on the way
+                            to becoming customers. Out of 1,640 leads, 13.7% closed,
+                            and a manager can click each stage to see where the biggest
+                            losses happen.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Follows 1,640 leads from first contact to a closed sale</li>
+                            <li>Shows a 13.7% close rate and the stages that lose the most people</li>
+                            <li>Helps a team decide where to follow up faster</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary" href="https://revenue-funnel.apps.grok.bot" target="_blank" rel="noopener noreferrer">Open the live demo</a>
+                        </div>
+                        <div class="project-tags">
+                            <span>Data Analytics</span>
+                            <span>Funnel Modeling</span>
+                            <span>Interactive Web Dashboard</span>
                         </div>
                     </article>
 
@@ -536,71 +573,6 @@
                             <span>Classification</span>
                             <span>AI Triage</span>
                             <span>CSV Import</span>
-                        </div>
-                    </article>
-
-                    <article class="project reveal tilt-card">
-                        <p class="project-label">APIs and Web Services · TripleTen</p>
-                        <h3>House Price Prediction API</h3>
-                        <p class="project-summary">
-                            This web service estimates a home price from details like
-                            bedrooms, bathrooms, and square footage. You send the
-                            details, it checks that they make sense, and it returns
-                            a price in dollars.
-                        </p>
-                        <div class="project-links">
-                            <a class="btn btn-primary" href="https://github.com/YoStoo/house-price-api" target="_blank" rel="noopener noreferrer">View the code</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>Pydantic</span>
-                            <span>scikit-learn</span>
-                        </div>
-                    </article>
-
-                    <article class="project reveal tilt-card">
-                        <p class="project-label">Neural Networks · TripleTen</p>
-                        <h3>Insurance Cost Neural Network</h3>
-                        <p class="project-summary">
-                            This model estimates a person's yearly medical insurance
-                            bill from details like age, BMI, and whether they smoke.
-                            On people it had not seen before, it was much closer than
-                            simply guessing the typical bill for everyone.
-                        </p>
-                        <div class="project-links">
-                            <a class="btn btn-primary" href="https://github.com/YoStoo/insurance-cost-neural-net" target="_blank" rel="noopener noreferrer">View the code</a>
-                            <a class="btn btn-secondary" href="https://github.com/YoStoo/insurance-cost-neural-net/blob/main/insurance_nn.ipynb" target="_blank" rel="noopener noreferrer">Open the notebook</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Keras</span>
-                            <span>TensorFlow</span>
-                            <span>scikit-learn</span>
-                            <span>Jupyter Notebook</span>
-                        </div>
-                    </article>
-
-                    <article class="project reveal tilt-card">
-                        <p class="project-label">Docker &amp; Kubernetes · TripleTen</p>
-                        <h3>Titanic Survival Prediction API</h3>
-                        <p class="project-summary">
-                            This web service predicts whether a Titanic passenger
-                            would have survived, based on details like ticket class,
-                            age, and fare. Anyone can run the packaged app with one
-                            command and try a prediction in the browser.
-                        </p>
-                        <div class="project-links">
-                            <a class="btn btn-primary" href="https://github.com/YoStoo/titanic-survival-api" target="_blank" rel="noopener noreferrer">View the code</a>
-                            <a class="btn btn-secondary" href="https://hub.docker.com/r/stoo14/titanic-survival-api" target="_blank" rel="noopener noreferrer">Docker Hub</a>
-                        </div>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>scikit-learn</span>
-                            <span>Docker</span>
-                            <span>Kubernetes</span>
-                            <span>GitHub Actions</span>
                         </div>
                     </article>
                 </div>
